@@ -6,27 +6,17 @@ This repository contains a labeled image dataset for training and evaluating dee
 
 ## 📁 Dataset Overview
 
-- **Total images**: 2883
+- **Total images**: 1427
 - **Categories**:  
-  - Sting
-  - Scab  
-  - Sting bug  
-  - Leaf roller
-  - Russet 
-  - Entry
-  - Flyspeck
-  - Bitter pit
-  - Bitter rot
-  - Frost
-  - Plum Curculio
-  - Sooty
-  - Sun Damage
-  - healthy
+  - Apple
+  - Apple branch
+  - Apple stem
+  
 
 - **Dataset Split**:
-- Train set  images
-- Valid set  images
-- Test set  images
+- Train set 1168 images
+- Valid set 194 images
+- Test set 65 images
   
 
 - **Annotation format**: [YOLOv7 / COCO / YOLOv8]
@@ -42,7 +32,7 @@ This dataset is hosted on **Roboflow**. You can download it directly using the f
 
 ### 📦 Use Roboflow Export Link
 
-👉 [Download Dataset on Roboflow](https://app.roboflow.com/ross-um1nq/apple_fruit_harvesting)   
+👉 [Download Dataset on Roboflow](https://app.roboflow.com/ross-um1nq/apple_stem)   
 
 
 
@@ -59,7 +49,7 @@ Please also cite the following work:
 
 @misc{username2023project,
   author = {FREC-Engineer},
-  title = {Apple_fruit_defects},
+  title = {Apple_stem_branch_segment},
   year = {2026},
-  howpublished = {\url{https://github.com/FREC-Engineer/Apple_fruit_defects}}
+  howpublished = {\url{https://github.com/FREC-Engineer/Apple_stem_branch_segment}}
 }
